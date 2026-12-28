@@ -1,6 +1,6 @@
 {
   "name": "@local/bandizip",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": true,
   "type": "module",
   "description": "DeepSeek Harness plugin that drives the local Bandizip console tool (bz.exe) through nine semantic tools: list, extract, create, compress, decompress, check, detect, diff and convert.",
@@ -38,7 +38,7 @@
     "icon.svg"
   ],
   "engines": {
-    "dsh": ">=0.2.2-0 <0.3.0-0 || ^0.3.0-rc.1"
+    "dsh": ">=0.2.2-0 <0.3.0-0 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {
